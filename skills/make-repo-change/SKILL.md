@@ -10,10 +10,11 @@ Make focused changes to an existing repository.
 ## Workflow
 
 1. Understand and locate the problem by inspecting the relevant repository context, implementation, and constraints. Search the repository for other instances of the same problem and for every place that implements or describes the affected behavior, including documentation, configuration, and agent instructions.
-2. Before modifying the repository, stop and align with the user. State only the core logic: the problem and where it occurs, the expected behavior, and the modification approach, including what it removes. Do not begin the modification until the user confirms.
-3. After confirmation, implement the smallest complete change, commit only the files it touches, and briefly report the result, including what was removed.
+2. Check the requested outcome and the scope of existing authorization. Proceed without asking again when a confirmed plan, an explicit instruction to proceed, or standing permission covers the change. Respect any required review or approval. A broad goal alone does not authorize edits.
+3. If approval is still needed or a material decision is unresolved, summarize the problem and location, expected behavior, proposed change, and what it removes. Ask for the missing decision and wait before making the affected edits.
+4. Implement the smallest complete change within scope. Verify the result, commit only your changes when permitted, and briefly report the outcome and what was removed.
 
-Keep the work within the aligned problem and expected behavior. If either changes materially during implementation, stop and realign before continuing. When the user corrects one instance, search for every instance of the same problem and realign on all of them at once.
+If new evidence or a user correction changes the problem or expected behavior, check all affected instances and reassess authorization together. Ask only about decisions outside the agreed scope or still unresolved. Choose routine implementation details independently.
 
 ## Complete change
 
