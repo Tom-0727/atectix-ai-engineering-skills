@@ -21,6 +21,7 @@ A change is complete when nothing it supersedes or leaves unused remains:
 
 - Replace or delete the superseded code, documentation, configuration, and instructions instead of adding the new version alongside them, and delete the code and configuration the change leaves unused.
 - Keep no compatibility aliases, branches that preserve the old behavior, or optional modes for anything the change replaces or the user rejects.
+- Write updated code comments, documentation, and instructions in the present state—describe what currently applies without edit traces or contrast with what was replaced (e.g., avoid "no longer...", "previously...", "changed from..."). Put what changed in the commit message or your report to the user, not in the maintained files.
 - When the affected fact or rule is stated in several places, keep one authoritative statement and make the others refer to it.
 - Before committing, remove the drafts, scratch files, and other intermediate artifacts produced during the work.
 - Before reporting, search for the old names and wording to confirm they are gone.
